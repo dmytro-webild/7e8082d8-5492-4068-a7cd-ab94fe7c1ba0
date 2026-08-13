@@ -26,7 +26,7 @@ export default function ContactSection() {
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-2 w-full sm:w-auto">
                 <a
-                  href="mailto:contact@gastineaucoding.com"
+                  href="mailto:gastineaucoding@gmail.com"
                   className="flex items-center justify-center gap-2.5 px-6 py-3.5 rounded primary-button text-primary-cta-text font-medium text-base transition-all w-full sm:w-auto"
                 >
                   <Mail className="w-5 h-5" />
