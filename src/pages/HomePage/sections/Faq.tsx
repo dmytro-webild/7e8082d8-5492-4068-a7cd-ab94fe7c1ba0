@@ -13,7 +13,6 @@ export default function FaqSection(): React.JSX.Element {
         title="Frequently Asked Questions"
         description="Everything you need to know about working with me."
         items={[
-          {"answer":"Most projects are completed within 2-4 weeks depending on scope. Working directly with a single specialist keeps communication fast and eliminates agency overhead.","question":"How long does a typical project take?"},
           {"question":"What is your pricing structure?","answer":"I offer transparent, project-based pricing tailored to your requirements. Every package includes custom design, clean code, responsive layouts, and SEO setup."},
           {"answer":"Yes, I provide dedicated post-launch support and monthly maintenance to keep your site updated, secure, and running smoothly.","question":"Do you offer ongoing maintenance?"},
           {"question":"Can you redesign my existing website?","answer":"Absolutely. I specialize in complete site rebuilds that modernize your brand presence while protecting your existing content and search rankings."},
