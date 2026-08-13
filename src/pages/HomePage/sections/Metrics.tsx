@@ -14,7 +14,7 @@ export default function MetricsSection(): React.JSX.Element {
                 description="Building digital products that drive real results."
                 metrics={[
                   {
-                    value: "100+",
+                    value: "63",
                     title: "Projects Delivered",
                     features: [
                       "E-commerce platforms",
