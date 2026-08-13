@@ -1,9 +1,3 @@
-// AUTO-GENERATED shell by per-section-migrate.
-// Section bodies live in the sibling sections/ folder (one file per section).
-// Edit those section files directly. Non-block content (wrappers,
-// non-inlinable sections) is preserved inline; extracted section blocks
-// become component refs.
-
 import { StyleProvider } from "@/components/ui/StyleProvider";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import React from 'react';
@@ -15,34 +9,27 @@ import TestimonialsSection from './HomePage/sections/Testimonials';
 import MetricsSection from './HomePage/sections/Metrics';
 import TeamSection from './HomePage/sections/Team';
 import FaqSection from './HomePage/sections/Faq';
-import ContactSection from './HomePage/sections/Contact';
 
 export default function HomePage(): React.JSX.Element {
   return (
-<StyleProvider siteBackground="aurora" heroBackground="lightRaysCorner" buttonVariant="stagger">
-        <SiteBackgroundSlot />
+    <StyleProvider siteBackground="aurora" heroBackground="lightRaysCorner" buttonVariant="stagger">
+      <SiteBackgroundSlot />
 
-        
+      <HeroSection />
 
-        <HeroSection />
+      <ServicesSection />
 
-        <ServicesSection />
+      <WorkSection />
 
-        <WorkSection />
+      <PromiseSection />
 
-        <PromiseSection />
+      <TestimonialsSection />
 
-        <TestimonialsSection />
+      <MetricsSection />
 
-        <MetricsSection />
+      <TeamSection />
 
-        <TeamSection />
-
-        <FaqSection />
-
-        <ContactSection />
-
-        
-      </StyleProvider>
+      <FaqSection />
+    </StyleProvider>
   );
 }
