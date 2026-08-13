@@ -1,24 +1,20 @@
 import { Mail, Phone } from "lucide-react";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import TextAnimation from "@/components/ui/TextAnimation";
-"import { Mail, Phone } from 'lucide-react';"
-"import ScrollReveal from '@/components/ui/ScrollReveal';"
-"import TextAnimation from '@/components/ui/TextAnimation';"
 
 export default function ContactSection() {
   return (
     <div data-webild-section="contact" id="contact">
-      <section aria-label="Contact section" className="py-20 bg-background">
+      <section aria-label="Contact section" className="bg-background">
         <div className="w-content-width mx-auto">
-          <ScrollReveal variant="slide-up" className="flex items-center justify-center py-20 card rounded">
+          <ScrollReveal variant="slide-up" className="flex items-center justify-center card rounded">
             <div className="flex flex-col items-center w-full md:w-2/3 lg:w-1/2 gap-6 px-5 text-center">
               <div className="px-3 py-1 text-sm card rounded w-fit text-accent">
                 <p>Get in Touch</p>
               </div>
 
               <TextAnimation
-                text="Ready to Transform Your Digital Presence?"
-                variant="fade-blur"
+                text="Ready to Transform Your Digital Presence?"variant="fade-blur"
                 gradientText={true}
                 tag="h2"
                 className="text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance text-foreground"
