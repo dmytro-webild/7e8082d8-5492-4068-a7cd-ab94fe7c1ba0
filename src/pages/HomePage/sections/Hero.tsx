@@ -15,27 +15,27 @@ const secondaryButton = {
 };
 const leftItems = [
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-6.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-7.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   }
 ];
 const rightItems = [
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-2.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-5.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
