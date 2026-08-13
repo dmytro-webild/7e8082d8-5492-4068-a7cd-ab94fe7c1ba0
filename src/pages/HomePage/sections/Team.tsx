@@ -12,7 +12,7 @@ export default function TeamSection(): React.JSX.Element {
         tag="Solo Specialist"
         title="Meet Your Designer & Developer"
         description="I handle everything from concept and design to engineering and deployment."
-        members={[{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp","name":"Cameron Gastineau","role":"Founder & Lead Developer"}]}
+        members={[{"imageSrc":"","name":"Cameron Gastineau","role":"Founder & Lead Developer"}]}
       />
             </div>
   );
