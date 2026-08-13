@@ -38,7 +38,7 @@ const rightItems = [
     imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp"
   },
   {
-    imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-8.webp"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png"
   }
 ];
 
