@@ -21,7 +21,7 @@ function getPageComponent(pageFile: string) {
 // pre-commit gate (esbuild + tsc see only static errors). Sandbox-only —
 // public deploys never iframe themselves so the probe stays silent.
 const RENDER_STATUS_URL = '/__webild/render-status'
-const RENDER_PROBE_DELAY_MS = 1500
+const RENDER_PROBE_DELAY_MS = 2500
 const RENDER_PROBE_MIN_TEXT_LEN = 30
 
 interface RenderStatusPayload {
