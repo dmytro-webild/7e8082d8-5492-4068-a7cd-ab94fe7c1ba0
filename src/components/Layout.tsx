@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarDropdown
-                logo="Gastineau Technology"
+                logo="Gastineau Coding"
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "Work", href: "#work" },
@@ -23,7 +23,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <FooterSimpleReveal
-                brand="Gastineau Technology"
+                brand="Gastineau Coding"
                 columns={[
                   {
                     title: "Company",
@@ -53,7 +53,7 @@ export default function Layout() {
                     ],
                   },
                 ]}
-                copyright="© 2026 Gastineau Technology. All rights reserved."
+                copyright="© 2026 Gastineau Coding. All rights reserved."
                 links={[
                   { label: "Privacy Policy", href: "#" },
                   { label: "Terms of Service", href: "#" },
