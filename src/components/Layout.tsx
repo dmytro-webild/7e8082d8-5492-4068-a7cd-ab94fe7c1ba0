@@ -10,7 +10,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarDropdown
-                logo="Webild"
+                logo="Gastineau Technology"
                 navItems={[
                   { name: "Services", href: "#services" },
                   { name: "Work", href: "#work" },
@@ -23,7 +23,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <FooterSimpleReveal
-                brand="Webild"
+                brand="Gastineau Technology"
                 columns={[
                   {
                     title: "Company",
@@ -53,7 +53,7 @@ export default function Layout() {
                     ],
                   },
                 ]}
-                copyright="© 2026 Webild. All rights reserved."
+                copyright="© 2026 Gastineau Technology. All rights reserved."
                 links={[
                   { label: "Privacy Policy", href: "#" },
                   { label: "Terms of Service", href: "#" },
