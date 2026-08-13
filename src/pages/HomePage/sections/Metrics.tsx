@@ -34,7 +34,7 @@ export default function MetricsSection(): React.JSX.Element {
                     ],
                   },
                   {
-                    value: "1",
+                    value: "2",
                     title: "Years Experience",
                     features: [
                       "Industry expertise",
