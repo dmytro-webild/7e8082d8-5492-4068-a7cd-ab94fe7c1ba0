@@ -2,24 +2,23 @@ import { motion } from "motion/react";
 
 export default function AnimatedLettersBackground() {
   return (
-    <div className="fixed inset-0 -z-10 bg-[#080808] overflow-hidden pointer-events-none select-none">
-      {/* Matte black ambient glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,102,0.15),transparent_65%)]" />
+    <div className="fixed inset-0 -z-10 bg-[#0a0a0a] overflow-hidden pointer-events-none select-none">
+      {/* Matte black ambient gradient */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,255,102,0.12),transparent_70%)]" />
 
       {/* Floating Green Glowing G */}
       <motion.div
-        className="absolute left-[3vw] top-[8vh] text-[32vw] font-extrabold leading-none text-[#00ff66] opacity-70 select-none pointer-events-none"
+        className="absolute left-[5vw] top-[15vh] text-[35vw] font-black leading-none text-[#00ff66] pointer-events-none select-none"
         style={{
-          textShadow: "0 0 30px #00ff66, 0 0 70px #00ff66, 0 0 130px #00ff66, 0 0 200px rgba(0,255,102,0.8)",
+          textShadow: "0 0 20px #00ff66, 0 0 50px #00ff66, 0 0 100px rgba(0, 255, 102, 0.8)",
           fontFamily: "var(--font-sans)",
         }}
         animate={{
-          y: [-60, 60, -60],
-          scale: [1, 1.06, 1],
-          rotate: [-2, 2, -2],
+          y: [-50, 50, -50],
+          scale: [1, 1.05, 1],
         }}
         transition={{
-          duration: 8,
+          duration: 9,
           repeat: Infinity,
           ease: "easeInOut",
         }}
@@ -29,27 +28,23 @@ export default function AnimatedLettersBackground() {
 
       {/* Floating Green Glowing C */}
       <motion.div
-        className="absolute right-[3vw] bottom-[8vh] text-[32vw] font-extrabold leading-none text-[#00ff66] opacity-70 select-none pointer-events-none"
+        className="absolute right-[5vw] bottom-[15vh] text-[35vw] font-black leading-none text-[#00ff66] pointer-events-none select-none"
         style={{
-          textShadow: "0 0 30px #00ff66, 0 0 70px #00ff66, 0 0 130px #00ff66, 0 0 200px rgba(0,255,102,0.8)",
+          textShadow: "0 0 20px #00ff66, 0 0 50px #00ff66, 0 0 100px rgba(0, 255, 102, 0.8)",
           fontFamily: "var(--font-sans)",
         }}
         animate={{
-          y: [60, -60, 60],
-          scale: [1, 1.06, 1],
-          rotate: [2, -2, 2],
+          y: [50, -50, 50],
+          scale: [1, 1.05, 1],
         }}
         transition={{
-          duration: 10,
+          duration: 11,
           repeat: Infinity,
           ease: "easeInOut",
         }}
       >
         C
       </motion.div>
-
-      {/* Subtle vignette layer to maintain dark matte center */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,#080808_85%)]" />
     </div>
   );
 }
