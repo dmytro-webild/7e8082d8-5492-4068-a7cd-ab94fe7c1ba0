@@ -34,7 +34,7 @@ export default function ContactSection() {
                 </a>
 
                 <a
-                  href="tel:+15551234567"
+                  href="tel:7653700348"
                   className="flex items-center justify-center gap-2.5 px-6 py-3.5 rounded secondary-button text-secondary-cta-text font-medium text-base transition-all w-full sm:w-auto"
                 >
                   <Phone className="w-5 h-5" />
