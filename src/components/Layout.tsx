@@ -1,14 +1,14 @@
 import { Outlet } from 'react-router-dom';
 
 import { StyleProvider } from '@/components/ui/StyleProvider';
-import SiteBackgroundSlot from '@/components/ui/SiteBackgroundSlot';
+import AnimatedLettersBackground from '@/components/custom/AnimatedLettersBackground';
 import NavbarDropdown from "@/components/ui/NavbarDropdown";
 import FooterSimpleReveal from "@/components/sections/footer/FooterSimpleReveal";
 
 export default function Layout() {
   return (
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
-      <SiteBackgroundSlot />
+      <AnimatedLettersBackground />
       <NavbarDropdown
                 logo="Gastineau Coding"
                 navItems={[
