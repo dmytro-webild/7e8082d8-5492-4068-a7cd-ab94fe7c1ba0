@@ -18,7 +18,7 @@ const leftItems = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=1"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=2"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786670475498-0wfp6o36.jpg"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=3"
