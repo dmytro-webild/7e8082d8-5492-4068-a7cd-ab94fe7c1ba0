@@ -15,10 +15,10 @@ const secondaryButton = {
 };
 const leftItems = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=1"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=2"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
@@ -32,24 +32,24 @@ const rightItems = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=3"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=4"
   }
 ];
 const centerItems = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=5"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=6"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
