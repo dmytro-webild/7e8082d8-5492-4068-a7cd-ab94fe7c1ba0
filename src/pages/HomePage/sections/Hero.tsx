@@ -26,7 +26,7 @@ const leftItems = [
 ];
 const rightItems = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=4"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786670885087-605w5wrf.jpg"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=5"
