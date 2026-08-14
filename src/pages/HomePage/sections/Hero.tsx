@@ -21,38 +21,18 @@ const leftItems = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=2"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=3"
   }
 ];
 const rightItems = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=3"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
-  },
-  {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=4"
-  }
-];
-const centerItems = [
+  },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=5"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
-  },
-  {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg?_wi=6"
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   }
 ];
 
@@ -69,7 +49,6 @@ type HeroSplitVerticalMarqueeTallProps = {
 
 const HeroInline = () => {
   const duplicatedLeft = [...leftItems, ...leftItems, ...leftItems, ...leftItems];
-  const duplicatedCenter = [...centerItems, ...centerItems, ...centerItems, ...centerItems];
   const duplicatedRight = [...rightItems, ...rightItems, ...rightItems, ...rightItems];
 
   return (
@@ -118,16 +97,6 @@ const HeroInline = () => {
 
           <div className="flex-1 overflow-hidden mask-fade-y-medium">
             <div className="flex flex-col gap-2 xl:gap-3 2xl:gap-4 animate-marquee-vertical-reverse">
-              {duplicatedCenter.map((item, index) => (
-                <div key={index} className="shrink-0 aspect-4/5 p-1 xl:p-2 2xl:p-3 card rounded overflow-hidden">
-                  <ImageOrVideo imageSrc={item.imageSrc} videoSrc={item.videoSrc} />
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="flex-1 overflow-hidden mask-fade-y-medium">
-            <div className="flex flex-col gap-2 xl:gap-3 2xl:gap-4 animate-marquee-vertical">
               {duplicatedRight.map((item, index) => (
                 <div key={index} className="shrink-0 aspect-4/5 p-1 xl:p-2 2xl:p-3 card rounded overflow-hidden">
                   <ImageOrVideo imageSrc={item.imageSrc} videoSrc={item.videoSrc} />
