@@ -15,10 +15,10 @@ const secondaryButton = {
 };
 const leftItems = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786643773111-a9pajelx.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786643773111-a9pajelx.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
@@ -32,13 +32,13 @@ const rightItems = [
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786643773111-a9pajelx.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/tmp/laptop-showing-previous-website-projects-1786606962976-ebb0f427.png?_wi=7"
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786643773111-a9pajelx.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3HONwrAt3chQnsXHE1xwrsWe1jf/uploaded-1786669864520-o1pp3io4.jpg"
   }
 ];
 
